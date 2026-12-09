@@ -69,7 +69,7 @@ dotnet run
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Official documentation: [Blazor Tooltip collision documentation](https://blazor.syncfusion.com/documentation/tooltip/collision)
+- Official documentation: [Blazor Tooltip position documentation](https://blazor.syncfusion.com/documentation/tooltip/position#change-collision-target-to-viewport-when-setting-target)
 
 ## License
 
